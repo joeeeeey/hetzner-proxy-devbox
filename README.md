@@ -199,3 +199,7 @@ Key defaults live in `inventory/group_vars/devboxes.yml`:
   credentials to a public repo.
 - The Hetzner VM's own IPv4 is not intended to be the fixed proxy egress IP.
 - The project currently does not manage proxy-provider APIs or buy IPs.
+
+## License
+
+This project is licensed under the [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) license.
